@@ -1,6 +1,6 @@
 <h1 align="center" style="margin-bottom: 0; color: #58A6FF;">Sai Natarajan</h1>
 <p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Senior+ML+%2F+AI+Engineer+%E2%80%A2+LLMs+%26+Agentic+Systems;Shipping+evaluated%2C+observable+AI+to+production;PhD+in+Deep+Learning" alt="Typing subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=650&lines=Senior+ML+%2F+AI+Engineer+%E2%80%A2+LLMs+%26+Agentic+Systems;Shipping+evaluated%2C+observable+AI+to+production;PhD+in+Deep+Learning" alt="Typing subtitle" />
 </p>
 
 <p align="center">
