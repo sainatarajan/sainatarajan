@@ -15,7 +15,7 @@
 
 I build AI systems that hold up in production. My focus is **LLM and agentic pipelines**, **inference and serving**, and **evaluation and observability**: making models fast, measurable and reliable rather than impressive in a demo.
 
-Over 6+ years I have shipped models in regulated environments: multi-stage **LangGraph** agent pipelines, real-time streaming correction with sub-4s latency at ~250 documents/day, regression suites that benchmark accuracy, latency and token cost, and multi-GPU **vLLM** serving with prefix caching and routing. Before LLMs, I worked on 2D/3D segmentation, domain adaptation and 3D reconstruction.
+Over 7+ years I have shipped models in regulated environments: multi-stage **LangGraph** agent pipelines, real-time streaming correction with sub-4s latency at ~250 documents/day, regression suites that benchmark accuracy, latency and token cost, and multi-GPU **vLLM** serving with prefix caching and routing. Before LLMs, I worked on 2D/3D segmentation, domain adaptation and 3D reconstruction.
 
 I hold a **PhD in Deep Learning** from Universitat Pompeu Fabra and I'm co-inventor on PCT patent `PCT/EP2024/085488`. Based in Barcelona.
 
@@ -105,56 +105,7 @@ I hold a **PhD in Deep Learning** from Universitat Pompeu Fabra and I'm co-inven
 
 <hr />
 
-## Selected Work
 
-<table>
-  <thead>
-    <tr>
-      <th>Where</th>
-      <th>What I built</th>
-      <th>Outcome</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr>
-    <td>mediaire</td>
-    <td>Real-time streaming correction of live dictated reports (grammar, typos, declension) on async Python</td>
-    <td>Sub-4s responses, ~250 reports/day, 21% customer-base growth</td>
-  </tr>
-
-  <tr>
-    <td>mediaire</td>
-    <td>Multi-stage LangGraph agent pipelines for report generation, plus a tool-using support chatbot</td>
-    <td>Shipped in a CE-marked product suite</td>
-  </tr>
-
-  <tr>
-    <td>mediaire</td>
-    <td>LLM regression and evaluation suite: repeated sampling, quality gates, Langfuse tracing and prompt versioning</td>
-    <td>Benchmarked Gemini, OpenAI and open-weight models; added Gemma fallback for provider outages</td>
-  </tr>
-
-  <tr>
-    <td>Inference</td>
-    <td>Multi-GPU vLLM serving on 4x L40S with prefix caching and routing; NVIDIA Triton; speculative decoding</td>
-    <td>Self-hosted open-weight model serving</td>
-  </tr>
-
-  <tr>
-    <td>3D Shaper Medical</td>
-    <td>DenCT: phantomless CT calibration</td>
-    <td>Integrated into Zimmer Biomet's SignatureONE; PCT patent <code>PCT/EP2024/085488</code></td>
-  </tr>
-
-  <tr>
-    <td>SimOSpine</td>
-    <td>Co-founder and technical lead of a Class IIb software medical device</td>
-    <td>Built to EU MDR / IEC 62304</td>
-  </tr>
-</tbody>
-</table>
-
-<hr />
 
 <p align="center">
   <i>Open to conversations about LLM systems, inference and applied AI.</i>
